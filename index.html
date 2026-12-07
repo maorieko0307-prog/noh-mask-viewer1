@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>能面3Dビューア</title>
 
-<script type="module" src="https://unpkg.com/@google/model-viewer@3.4.0/dist/model-viewer1.min.js"></script>
+<script type="module" src="https://unpkg.com/@google/model-viewer1@3.4.0/dist/model-viewer1.min.js"></script>
 
 <style>
 body {
@@ -12,7 +12,7 @@ body {
   font-family: sans-serif;
 }
 
-model-viewer {
+model-viewer1 {
   width: 100%;
   height: 600px;
   background-color: #dddddd;
@@ -25,10 +25,10 @@ model-viewer {
 
 <h1>能面3Dビューア</h1>
 
-<model-viewer
+<model-viewer1
 src="./aka_20.1.glb"
 camera-controls
 auto-rotate
 ar
 ar-modes="webxr scene-viewer quick-look">
-</model-viewer>
+</model-viewer1>
